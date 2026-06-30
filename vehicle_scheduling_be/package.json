@@ -1,0 +1,12 @@
+{
+  "name": "vehicle-scheduling-be",
+  "version": "1.0.0",
+  "description": "Affordmed Campus Hiring Evaluation - Vehicle Maintenance Scheduler",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2"
+  }
+}

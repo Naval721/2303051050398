@@ -1,0 +1,15 @@
+{"timestamp":"2026-06-30T08:35:00.309Z","level":"INFO","message":"Starting Vehicle Maintenance Scheduler"}
+{"timestamp":"2026-06-30T08:35:00.648Z","level":"WARN","message":"Failed to fetch depots from remote server. Using local mocks.","error":"Request failed with status code 503"}
+{"timestamp":"2026-06-30T08:35:00.702Z","level":"WARN","message":"Failed to fetch vehicles from remote server. Using local mocks.","error":"Request failed with status code 503"}
+{"timestamp":"2026-06-30T08:35:00.705Z","level":"INFO","message":"Solved schedule for Depot 1","depotId":1,"totalImpact":34,"timeSpent":20}
+{"timestamp":"2026-06-30T08:35:00.706Z","level":"INFO","message":"Solved schedule for Depot 2","depotId":2,"totalImpact":39,"timeSpent":25}
+{"timestamp":"2026-06-30T08:40:40.680Z","level":"INFO","message":"Starting Vehicle Maintenance Scheduler"}
+{"timestamp":"2026-06-30T08:40:40.768Z","level":"WARN","message":"Failed to fetch depots from remote server. Using local mocks.","error":"Request failed with status code 503"}
+{"timestamp":"2026-06-30T08:40:40.826Z","level":"WARN","message":"Failed to fetch vehicles from remote server. Using local mocks.","error":"Request failed with status code 503"}
+{"timestamp":"2026-06-30T08:40:40.829Z","level":"INFO","message":"Solved schedule for Depot 1","depotId":1,"totalImpact":34,"timeSpent":20}
+{"timestamp":"2026-06-30T08:40:40.831Z","level":"INFO","message":"Solved schedule for Depot 2","depotId":2,"totalImpact":39,"timeSpent":25}
+{"timestamp":"2026-06-30T08:47:27.750Z","level":"INFO","message":"Starting Vehicle Maintenance Scheduler"}
+{"timestamp":"2026-06-30T08:47:27.816Z","level":"WARN","message":"Failed to fetch depots from remote server. Using local mocks.","error":"Request failed with status code 503"}
+{"timestamp":"2026-06-30T08:47:27.883Z","level":"WARN","message":"Failed to fetch vehicles from remote server. Using local mocks.","error":"Request failed with status code 503"}
+{"timestamp":"2026-06-30T08:47:27.886Z","level":"INFO","message":"Solved schedule for Depot 1","depotId":1,"totalImpact":34,"timeSpent":20}
+{"timestamp":"2026-06-30T08:47:27.887Z","level":"INFO","message":"Solved schedule for Depot 2","depotId":2,"totalImpact":39,"timeSpent":25}
